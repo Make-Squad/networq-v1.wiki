@@ -8,7 +8,7 @@
 - [Amazon Rekognition](https://docs.aws.amazon.com/rekognition) 
 - [Amazon Rekognition Tutorial (Ruby)](https://hackernoon.com/building-a-face-recognition-web-app-in-under-an-hour-345aa91487c)
 
-** Pros: **
+*Pros:*
 - Works with Python and Javascript 
 
 ** Cons: ** 
