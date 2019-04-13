@@ -12,9 +12,11 @@
 **Pros:**
 - Works with Python and Javascript 
 - Robust documentation, even if its pretty difficult to navigate at times
+- Less expensive in the long
 
 **Cons:** 
 - Couldn't immediately find a lot of good tutorials 
+- Core business is not built on recognition software so they could shut it down
 
 ## Clarifai 
 - [Clarifai Website](https://www.clarifai.com)
@@ -26,6 +28,7 @@
 - Documentation looks pretty good from a bird's eye view
 
 **Cons:**
+- More expensive than Amazon in the long run
 
 ## Microsoft Azure 
 - [Microsoft Azure Face API](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/face-api/)
