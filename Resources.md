@@ -35,3 +35,8 @@
 
 **Pros:**
 - 30,000 free API calls per month
+
+Pros: 
+- A LOT of API calls; a lot more runway for growth 
+- Paired with Microsoft's cloud storage
+- Cheaper just like Amazon 
